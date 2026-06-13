@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iron Garage Gym</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+header{
+    background:rgba(0,0,0,0.8);
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    width:100%;
+    z-index:1000;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    color:#ff4500;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff4500;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:70px;
+    color:#ff4500;
+}
+
+.hero-content p{
+    font-size:24px;
+    margin:20px 0;
+}
+
+.btn{
+    background:#ff4500;
+    color:white;
+    padding:15px 35px;
+    text-decoration:none;
+    border-radius:5px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#ff6a33;
+}
+
+section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+    color:#ff4500;
+}
+
+.about{
+    display:flex;
+    gap:40px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.about img{
+    width:500px;
+    max-width:100%;
+    border-radius:10px;
+}
+
+.about-text{
+    flex:1;
+}
+
+.about-text p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+.pricing{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#1b1b1b;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    width:300px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#ff4500;
+    font-size:28px;
+}
+
+.price{
+    font-size:42px;
+    margin:20px 0;
+}
+
+.card ul{
+    list-style:none;
+    margin-bottom:25px;
+}
+
+.card ul li{
+    margin:12px 0;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+footer{
+    background:black;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">IRON GARAGE</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#plans">Plans</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>IRON GARAGE</h1>
+        <p>Build Strength. Build Confidence. Build Yourself.</p>
+        <a href="#plans" class="btn">Join Now</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Us</h2>
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=80">
+        <div class="about-text">
+            <p>
+                Welcome to Iron Garage Gym, where fitness meets dedication.
+                Our gym is equipped with modern machines, free weights,
+                professional trainers, and a motivating environment to help
+                you achieve your fitness goals. Whether you're a beginner or
+                an athlete, Iron Garage is the perfect place to transform
+                your body and mindset.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="plans">
+    <h2 class="section-title">Membership Plans</h2>
+
+    <div class="pricing">
+
+        <div class="card">
+            <h3>Monthly</h3>
+            <div class="price">₹3000</div>
+            <ul>
+                <li>Full Gym Access</li>
+                <li>Cardio Area</li>
+                <li>Weight Training</li>
+                <li>Locker Facility</li>
+            </ul>
+            <a href="#" class="btn">Join Now</a>
+        </div>
+
+        <div class="card">
+            <h3>6 Months</h3>
+            <div class="price">₹6000</div>
+            <ul>
+                <li>Full Gym Access</li>
+                <li>Cardio Area</li>
+                <li>Weight Training</li>
+                <li>Trainer Support</li>
+            </ul>
+            <a href="#" class="btn">Join Now</a>
+        </div>
+
+        <div class="card">
+            <h3>12 Months</h3>
+            <div class="price">₹12000</div>
+            <ul>
+                <li>Unlimited Access</li>
+                <li>Trainer Support</li>
+                <li>Diet Guidance</li>
+                <li>Premium Membership</li>
+            </ul>
+            <a href="#" class="btn">Join Now</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <p>📍 Iron Garage Gym</p>
+    <p>📞 +91 XXXXX XXXXX</p>
+    <p>📧 irongaragegym@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Iron Garage Gym. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
